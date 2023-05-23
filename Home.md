@@ -5,4 +5,4 @@
 
 * Update history appears to reset when a Windows upgrade is installed. On my machine, once Windows 11 22H2 was installed, all previous update history was unavailable.  
 
-* Certain methods to "fix" or "repair" Windows Update problems can remove all of the update history available to Windows Update Viewer.
+* Certain methods claiming to "fix" or "repair" Windows Update problems can remove all of the update history available to Windows Update Viewer.
