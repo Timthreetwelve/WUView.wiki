@@ -5,4 +5,6 @@
 
 * Update history appears to reset when a Windows upgrade is installed. On my machine, once Windows 11 22H2 was installed, all previous update history was unavailable.  
 
-* Certain methods claiming to "fix" or "repair" Windows Update problems can remove all of the update history available to Windows Update Viewer.
+* Certain methods claiming to "fix" or "repair" Windows Update problems can remove all the update history available to Windows Update Viewer. I learned this the hard way.
+
+* The total number of updates shown in Windows Update Viewer will not necessarily match what is shown in Update History in the Settings app. For example, on my machine, Update History shows 50 "Definition Updates" for Defender and Windows Update Viewer shows over 700. Microsoft _probably_ has a legitimate reason for capping the number of updates shown.
