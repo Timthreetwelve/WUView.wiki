@@ -1,4 +1,4 @@
-### Known Issues
+### There are a few Known Issues
 
 * It is possible that certain updates will show "InProgress" in the Result column even though they were successfully installed, and the machine has been rebooted. Those updates will have HResult code 0x80242014 which translates to WU_E_UH_POSTREBOOTSTILLPENDING "The post-reboot operation for the update is still in progress." This persists over multiple reboots. This appears to happen only when running Windows 10. Windows 11 doesn't seem to be subject to this bug.
 
