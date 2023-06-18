@@ -1,6 +1,9 @@
-### There are six possible result codes
 
-| Value | Meaning |
+#### There are six possible result codes. These result codes tell you if the update succeeded or failed or something else.
+
+Windows Update Viewer displays these codes in two places, the **Result** column in the grid section and again as **Result Code** in the details pane.
+
+| Result | Meaning |
 |---|---|
 | NotStarted | The operation is not started. |
 | InProgress *| The operation is in progress. |
