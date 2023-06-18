@@ -1,0 +1,14 @@
+### There are six possible result codes
+
+| Value | Meaning |
+|---|---|
+| NotStarted | The operation is not started. |
+| InProgress *| The operation is in progress. |
+| Succeeded | The operation was completed successfully. |
+| SucceededWithErrors | The operation is complete, but one or more errors occurred during the operation. The results might be incomplete. |
+| Failed | The operation failed to complete. |
+| Aborted | The operation is canceled. |
+
+[* See the known issue for InProgress and Windows 10](https://github.com/Timthreetwelve/WUView/wiki/Known-Issues#there-are-a-few-known-issues)
+
+[Source](https://learn.microsoft.com/en-us/windows/win32/api/wuapi/ne-wuapi-operationresultcode#constants)
