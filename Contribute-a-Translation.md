@@ -57,7 +57,7 @@ Specify the name of the language, as it should appear in the language drop-down 
 ***
 
 #### File Name
-When translation is complete, save the file as `Strings.xx-XX.xaml` where _xx-XX_ is the language code. Until a better method comes along, open a new Issue, include the word `Translation` in the title and attach the file.
+When translation is complete, save the file as `Strings.xx-XX.xaml` where _xx-XX_ is the language code. Until a better method comes along, open a new [Translation Issue](https://github.com/Timthreetwelve/WUView/issues/new/choose), fill out the form and attach the file.
 
 ***
 
