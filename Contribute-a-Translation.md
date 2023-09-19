@@ -56,13 +56,14 @@ Specify the name of the language, as it should appear in the language drop-down 
 
 ***
 
-#### File Name
-When translation is complete, save the file as `Strings.xx-XX.xaml` where _xx-XX_ is the language code. Until a better method comes along, open a new [Translation Issue](https://github.com/Timthreetwelve/WUView/issues/new/choose), fill out the form and attach the file.
+#### Acknowledgement
+If you wish to be acknowledged, specify your GitHub user ID, or another way you wish to be identified. The acknowledgement will appear on the About page.
+
 
 ***
 
-#### Acknowledgement
-If you wish to be acknowledged, specify your GitHub user ID, or another way you wish to be identified. The acknowledgement will appear on the About page.
+#### File Name
+When translation is complete, save the file as `Strings.xx-XX.xaml` where _xx-XX_ is the language code. Until a better method comes along, open a new [Translation Issue](https://github.com/Timthreetwelve/WUView/issues/new/choose), fill out the form and attach the file.
 
 <BR/>
 
