@@ -1,0 +1,59 @@
+#### Do's and Don'ts
+- **Do** use the `Languages/Strings.en-US.xaml` file as a starting point. This file will be up to date with the latest changes.
+
+- **Do** update the strings between the tags. For example, in the following, _Version_ would be updated to the appropriate word or phrase.
+``` XML
+<sys:String x:Key="About_Version">Version</sys:String>
+```
+
+- **Don't** change the opening or closing tags. 
+``` XML
+<sys:String x:Key="About_Example"> and </sys:String>
+```
+
+- **Don't** change the value of the key. 
+``` C
+x:Key="About_Example"
+```
+<BR/>
+
+#### File layout
+The file is arranged in sections. Strings are grouped together based on how or where in the application they are used. The key will provide a hint as to how the word or phrase is used.
+
+<BR/>
+
+#### Equivalent strings
+If a string is the same in en-US as the localized language, delete the line. For example, "OK" is the same in many languages, so 
+```XML 
+<sys:String x:Key="Button_OK">OK</sys:String>
+``` 
+could be deleted. If a string is not found in the localized language file, the fallback value in en-US will be used.
+
+<BR/>
+
+#### Interpolated strings
+When you see a digit in curly braces, (e.g., `{0}`), that string will be interpolated at runtime, replacing the `{0}` with an appropriate value. The value can be a string or a number. For example, "Displaying `{0}` of `{1}` updates" might be displayed as "Displaying 23 of 142 updates". In addition to checking the translation, also check that the placement of the `{0}` makes sense in the translated language.
+
+<BR/>
+
+#### Editor
+If you use an editor that can display the file in XML format, such as **Notepad++**, **Visual Studio** or  **VS Code**, it will be easier to visualize the file and see what needs to be updated.
+
+<BR/>
+
+#### Provide the Language Name
+Specify the name of the language, as it should appear in the language drop-down on the settings page.   The language code should appear after the language name. For example: `English (en-US)`
+
+<BR/>
+
+#### File Name
+When translation is complete, save the file as 'Strings.xx-XX.xaml' where xx-XX is the language code. Please don't sort the file or change the layout in any way.
+
+<BR/>
+
+#### Acknowledgement
+If you wish to be acknowledged, specify your GitHub user ID, or another way you wish to be identified. The acknowledgement will appear on the About page.
+
+<BR/>
+
+### Thank You! :heart:
