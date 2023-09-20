@@ -6,7 +6,7 @@ This is my first attempt at making an app multilingual, so please forgive any mi
 ***
 
 #### Do's and Don'ts
-- **Do** use the `Languages/Strings.en-US.xaml` file as a starting point. This file will be up to date with the latest changes.
+- **Do** use the [Languages/Strings.en-US.xaml](https://github.com/Timthreetwelve/WUView/blob/main/WUView/Languages/Strings.en-US.xaml) file as a starting point. This file will be up to date with the latest changes. Look to the upper right, there is a button labeled `Raw`. Immediately to the right of there is button there are buttons to copy or download the file. 
 
 - **Do** update the strings between the tags. For example, in the following, _Version_ would be updated to the appropriate word or phrase.
 ``` XML
