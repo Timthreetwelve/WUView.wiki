@@ -3,6 +3,8 @@ If you would like to contribute to the WUView translation effort your help would
 
 This is my first attempt at making an app multilingual, so please forgive any mistakes.
 
+If you have a question or feedback to share, I've enabled [Discussions](https://github.com/Timthreetwelve/WUView/discussions) for this repository. 
+
 ***
 
 #### Do's and Don'ts
@@ -29,15 +31,6 @@ x:Key="About_Example"
 
 #### File layout
 The file is arranged in sections. Strings are grouped together based on how or where in the application they are used. The key will provide a hint as to how the word or phrase is used.
-
-***
-
-#### Equivalent strings
-If a string is the same in en-US as the localized language, delete the line. For example, "OK" is the same in many languages, so 
-```XML 
-<sys:String x:Key="Button_OK">OK</sys:String>
-``` 
-could be deleted. If a string is not found in the localized language file, the fallback value in en-US will be used.
 
 ***
 
