@@ -52,7 +52,11 @@ If you use an editor that can display the file in XML format, such as **Notepad+
 ***
 
 #### Provide the Language Name
-Specify the name of the language, as it should appear in the language drop-down on the settings page.   The language code should appear after the language name. For example: `English (en-US)`
+- Specify the name of the language, as it should appear in the language drop-down on the settings page. This should be the **local spelling** of the language name.
+- The language name in English.
+- The language code. For example, `(en-US)` 
+
+Put this information after ` Language name here: ` in the comments of the language file.
 
 ***
 
@@ -63,7 +67,7 @@ If you wish to be acknowledged, specify your GitHub user ID, or another way you 
 ***
 
 #### File Name
-When translation is complete, save the file as `Strings.xx-XX.xaml` where _xx-XX_ is the language code. Until a better method comes along, open a new [Translation Issue](https://github.com/Timthreetwelve/WUView/issues/new/choose), fill out the form and attach the file.
+When translation is complete, save the file as `Strings.xx-XX.xaml` where _xx-XX_ is the language code. Until a better method comes along, open a new [Translation Issue](https://github.com/Timthreetwelve/WUView/issues/new/choose), fill out the form and attach the file. Or, open a pull request if you are comfortable with that method.
 
 <BR/>
 
