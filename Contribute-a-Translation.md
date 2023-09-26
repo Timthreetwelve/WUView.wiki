@@ -25,7 +25,7 @@ If you have a question or feedback to share, I've enabled [Discussions](https://
 x:Key="About_Example"
 ```
 
-- Please don't sort, minify, or prettify, the file or change the layout in any way.
+- Please don't sort, minify, or prettify the file or change the layout in any way.
 
 ***
 
