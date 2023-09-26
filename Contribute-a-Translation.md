@@ -62,6 +62,11 @@ If you wish to be acknowledged, specify your GitHub user ID, or another way you 
 #### File Name
 When translation is complete, save the file as `Strings.xx-XX.xaml` where _xx-XX_ is the language code. Until a better method comes along, open a new [Translation Issue](https://github.com/Timthreetwelve/WUView/issues/new/choose), fill out the form and attach the file. Or, open a pull request if you are comfortable with that method.
 
+***
+
+#### Pull Requests
+PR's are welcome for adding a new language or for making updates to an existing one.
+
 <BR/>
 
 ### Thank You! :heart:
