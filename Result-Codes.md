@@ -5,10 +5,10 @@ Windows Update Viewer displays these codes in two places, the **Result** column 
 
 | Result | Meaning |
 |---|---|
-| NotStarted | The operation is not started. |
-| InProgress *| The operation is in progress. |
+| Not Started | The operation is not started. |
+| In Progress *| The operation is in progress. |
 | Succeeded | The operation was completed successfully. |
-| SucceededWithErrors | The operation is complete, but one or more errors occurred during the operation. The results might be incomplete. |
+| Succeeded With Errors | The operation is complete, but one or more errors occurred during the operation. The results might be incomplete. |
 | Failed | The operation failed to complete. |
 | Aborted | The operation is canceled. |
 
