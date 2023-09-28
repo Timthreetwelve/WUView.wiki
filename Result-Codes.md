@@ -8,7 +8,7 @@ Windows Update Viewer displays these codes in two places, the **Result** column 
 | Not Started | The operation is not started. |
 | In Progress *| The operation is in progress. |
 | Succeeded | The operation was completed successfully. |
-| Succeeded With Errors | The operation is complete, but one or more errors occurred during the operation. The results might be incomplete. |
+| Succeeded with Errors | The operation is complete, but one or more errors occurred during the operation. The results might be incomplete. |
 | Failed | The operation failed to complete. |
 | Aborted | The operation is canceled. |
 
