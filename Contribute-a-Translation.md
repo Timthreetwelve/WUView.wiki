@@ -16,9 +16,14 @@
 ### How to contribute
 If you would like to contribute to the WUView translation effort your help would certainly be appreciated. 👏 
 
-This is my first attempt at making an app multilingual, so please forgive any mistakes.
+This is my first attempt at making an app multilingual, so it may take me a few iterations to get things right.
 
 If you have a question or feedback to share, I've enabled [Discussions](https://github.com/Timthreetwelve/WUView/discussions) for this repository. 
+
+***
+
+### Pull Requests
+PRs are welcome for adding a new language or for making updates to an existing one. Now that I'm more comfortable working with PRs, they are the preferred way to add or update a language. However, if you aren't comfortable with using a pull request, I'm happy to work with you to find a way that we are both comfortable with.
 
 ***
 
@@ -71,16 +76,10 @@ Put this information after ` Language name here: ` in the comments section at th
 ### Acknowledgement
 If you wish to be acknowledged, specify your GitHub user ID, or another way you wish to be identified. The acknowledgement will appear on the About page.
 
-
 ***
 
 ### File Name
 When translation is complete, save the file as `Strings.xx-XX.xaml` where _xx-XX_ is the language code. Until a better method comes along, open a new [Translation Issue](https://github.com/Timthreetwelve/WUView/issues/new/choose), fill out the form and attach the file. Or, open a pull request if you are comfortable with that method.
-
-***
-
-### Pull Requests
-PR's are welcome for adding a new language or for making updates to an existing one.
 
 <BR/>
 
