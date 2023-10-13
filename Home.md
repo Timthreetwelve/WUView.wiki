@@ -1,6 +1,6 @@
 ## Welcome to the Windows Update Viewer wiki!
 
-Thanks for taking and interest in Windows Update Viewer and thank you for the stars! ⭐ 
+Thanks for taking an interest in Windows Update Viewer and thank you for the stars! ⭐ 
 
 From this wiki you can view [known issues](https://github.com/Timthreetwelve/WUView/wiki/Known-Issues) and [troubleshooting](https://github.com/Timthreetwelve/WUView/wiki/TroubleShooting) tips. [Result codes](https://github.com/Timthreetwelve/WUView/wiki/Result-Codes) are also available.
 
