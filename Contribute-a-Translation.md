@@ -10,6 +10,7 @@
 |French|fr-FR|0.5.23|
 |German|de-DE|0.5.23|
 |Polish|pl-PL|0.5.24|
+|Slovak|sk-SK|0.5.25|
 |_Your Language_|?|?|
 ***
 
