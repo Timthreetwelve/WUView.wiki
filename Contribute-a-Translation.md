@@ -11,6 +11,7 @@
 |German|de-DE|0.5.23|
 |Polish|pl-PL|0.5.24|
 |Slovak|sk-SK|0.5.25|
+|Slovenian|sl-SL|0.6.0|
 |_Your Language_|?|?|
 ***
 
