@@ -12,7 +12,8 @@
 |Polish|pl-PL|0.5.24|
 |Slovak|sk-SK|0.5.25|
 |Slovenian|sl-SL|0.6.0|
-|_Your Language_|?|?|
+|Portuguese (Brazil)|pt-BR|0.6.1|
+|Korean|ko-KR|0.6.1
 ***
 
 ### How to contribute
